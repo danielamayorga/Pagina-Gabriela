@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>El Chori del Ocho</title>
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: rgb(245,245,245);
+  color: rgb(25,25,25);
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(to right, rgb(180,0,0), rgb(120,0,0));
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.2);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+  display: flex;
+  gap: 30px;
+  padding: 40px 20px;
+  align-items: flex-start;
+}
+
+/* COLUMNA IZQUIERDA */
+.principal {
+  flex: 3;
+}
+
+/* SECCIONES */
+section {
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+h2 {
+  color: rgb(170,0,0);
+  font-size: 28px;
+}
+
+/* MENÚ */
+.menu-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.menu-item {
+  background: white;
+  width: 220px;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.menu-item h3 {
+  color: rgb(160,0,0);
+}
+
+.menu-item p {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* GALERÍA */
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.foto {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(to bottom, rgb(210,210,210), rgb(235,235,235));
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* COLUMNA DERECHA (ANUNCIOS) */
+.anuncios {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  position: sticky;
+  top: 40px;
+}
+
+.anuncio {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.anuncio h3 {
+  color: rgb(170,0,0);
+}
+
+/* CONTACTO */
+#contacto {
+  background: white;
+  padding: 60px 20px;
+}
+
+/* FOOTER */
+footer {
+  background: rgb(120,0,0);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>EL CHORI DEL OCHO</h1>
+  <nav>
+    <a href="#menu">Menú</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="contenedor">
+
+  <!-- COLUMNA IZQUIERDA -->
+  <main class="principal">
+
+    <section id="menu">
+      <h2>NUESTRO MENÚ</h2>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>🌮 Tacos</h3>
+          <p>Deliciosos tacos de birria o panceta, acompanados de fresco pico de mango y una deliciosa tortilla artesanal</p>
+          <p>$14.000</p>
+        </div>
+
+        <div class="menu-item">
+          <h3>🧀 ChoriQueso</h3>
+          <p>Pan suave y esponjoso, junto a un delicioso chorizo bien sazonado y muuuuucho queso</p>
+          <p>$16.000</p>
+        </div>
+
+        <div class="menu-item">
+          <h3>🍔 Hamburguesa Clásica</h3>
+          <p>La combinacion perfecta entre carne jugosa, vegetales frescos y unas deliciosas papas caserass</p>
+          <p>$18.000</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2>GALERÍA</h2>
+      <div class="galeria">
+        <div class="foto">🌭</div>
+        <div class="foto">🍔</div>
+        <div class="foto">🧀</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- COLUMNA DERECHA -->
+  <aside class="anuncios">
+    <div class="anuncio">
+      <h3>🔥 Promo del día</h3>
+      <p>Chori especial + gaseosa</p>
+      <strong>$12.000</strong>
+    </div>
+
+    <div class="anuncio">
+      <h3>⭐ Más vendido</h3>
+      <p>Hamburguesa clásica</p>
+    </div>
+
+    <div class="anuncio">
+      <h3>📦 Domicilios</h3>
+      <p>Escríbenos por WhatsApp</p>
+    </div>
+  </aside>
+
+</div>
+
+<!-- CONTACTO ABAJO -->
+<section id="contacto">
+  <h2>CONTACTO</h2>
+  <p>📍 La Mesa, Cundinamarca</p>
+  <p>📱 321 321 4576</p>
+  <p>🕒 5:00 pm – 12:00 am</p>
+</section>
+
+<footer>
+  <p>© 2026 El Chori del Ocho</p>
+</footer>
+
+</body>
+</html>
